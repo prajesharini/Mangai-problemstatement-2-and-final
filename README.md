@@ -1,5 +1,5 @@
 
-# 🌸 Mangai – Women Safety Web Application
+# 🌸 Mangai – Women Safety Web Application (Problem Statement 2)
 
 Mangai is a full-stack women safety platform developed using **Lovable.ai**, a powerful AI-based web development tool. It enables users to manage emergency contacts, send instant SOS alerts, and get safety tips and emotional support through an AI chatbot.
 
