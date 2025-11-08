@@ -1,73 +1,115 @@
-# Welcome to your Lovable project
 
-## Project info
+# 🌸 Mangai – Women Safety Web Application
 
-**URL**: https://lovable.dev/projects/9cd9db97-ca3e-444e-9e9d-bef37b251462
+Mangai is a full-stack women safety platform developed using **Lovable.ai**, a powerful AI-based web development tool. It enables users to manage emergency contacts, send instant SOS alerts, and get safety tips and emotional support through an AI chatbot.
 
-## How can I edit this code?
+🔗 **Live Project URL:** [Mangai Web App](https://lovable.dev/projects/9cd9db97-ca3e-444e-9e9d-bef37b251462)
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+## 🧱 Tech Stack
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/9cd9db97-ca3e-444e-9e9d-bef37b251462) and start prompting.
+| Technology       | Purpose                                             | Key Benefits                                             |
+|-----------------|----------------------------------------------------|---------------------------------------------------------|
+| **Lovable.ai**   | AI-powered code generation and deployment         | Fast prototyping, collaborative editing, auto-deployment|
+| **React.js**     | Frontend library                                   | Component-based UI, interactive interfaces             |
+| **Vite**         | React build tool                                   | Lightning-fast dev server, optimized performance       |
+| **TypeScript**   | Typed JavaScript                                   | Fewer bugs, maintainable code                           |
+| **Tailwind CSS** | Utility-first CSS framework                        | Responsive design, clean layout, soft blue calming theme|
+| **shadcn-ui**    | UI components                                     | Accessible, prebuilt, polished UI elements             |
+| **Node.js + Express.js** | Backend server framework                      | Handles API requests, scalable, fast                    |
+| **Supabase (PostgreSQL)** | Database and Auth service                     | Secure login, role-based access, data storage          |
+| **Twilio API**   | Sending SMS alerts                                 | Real-time emergency messaging to contacts              |
+| **Socket.io**    | Real-time notifications                             | Instant alert updates                                   |
+| **OpenAI GPT + RAG** | AI chatbot with context-aware responses         | Safety tips, emotional support, interactive assistance |
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## 🧩 Core Features
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- 🔐 **Authentication** (Signup/Login) using Supabase Auth  
+- 📇 **Emergency Contacts** – Add up to 10 trusted contacts  
+- 🚨 **SOS Alert System** – Sends messages to all contacts via Twilio API  
+- 💬 **Mangai Buddy Chatbot** – AI assistant providing safety tips and support  
+- 👤 **Profile Management** – Change email, password, or upload profile picture  
+- 🧭 **User Dashboard** – View profile, contacts, and SOS alerts  
+- 📊 **Admin Panel** – Manage users and monitor alerts  
+- 🧠 **RAG AI Chatbot** – Context-aware responses using vector database  
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## ⚙️ Folder Structure
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
 ```
 
-**Edit a file directly in GitHub**
+/backend
+├── server.js
+├── routes/
+└── supabaseClient.js
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+/frontend
+├── src/
+├── components/
+├── pages/
+└── App.js
 
-**Use GitHub Codespaces**
+.env.example
+README.md
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+````
 
-## What technologies are used for this project?
+---
 
-This project is built with:
+## 🛠️ Setup Instructions (Local Development)
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+```bash
+# 1️⃣ Clone the repository
+git clone <YOUR_GITHUB_REPO_URL>
 
-## How can I deploy this project?
+# 2️⃣ Navigate to the project directory
+cd mangai
 
-Simply open [Lovable](https://lovable.dev/projects/9cd9db97-ca3e-444e-9e9d-bef37b251462) and click on Share -> Publish.
+# 3️⃣ Install dependencies
+npm install
 
-## Can I connect a custom domain to my Lovable project?
+# 4️⃣ Start the development server
+npm run dev
+````
 
-Yes, you can!
+---
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## 🔗 Environment Variables
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Create a `.env` file in the root and add the following:
+
+```env
+SUPABASE_URL=your_supabase_url
+SUPABASE_ANON_KEY=your_supabase_key
+TWILIO_ACCOUNT_SID=your_twilio_account_sid
+TWILIO_AUTH_TOKEN=your_twilio_auth_token
+TWILIO_PHONE_NUMBER=your_twilio_phone_number
+OPENAI_API_KEY=your_openai_api_key
+PORT=5000
+```
+
+---
+
+## 🚀 Deployment
+
+Mangai can be deployed directly via **Lovable.ai**:
+
+* Open the project in [Lovable.ai](https://lovable.dev/projects/9cd9db97-ca3e-444e-9e9d-bef37b251462)
+* Click **Share → Publish** to deploy live
+
+---
+
+## 🌈 Summary
+
+Mangai combines **technology, AI, and design** to create a calm, safe, and responsive women safety platform. The soft blue theme, emergency alerts, and AI-powered chatbot make it an interactive and empowering tool for users.
+
+
+
+If you want, I can also **create a shorter, GitHub “project showcase” version** with badges, features checklist, and quick links that looks very professional for hackathons.  
+
+Do you want me to make that version too?
+```
