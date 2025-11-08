@@ -109,7 +109,11 @@ Mangai combines **technology, AI, and design** to create a calm, safe, and respo
 
 
 
-If you want, I can also **create a shorter, GitHub “project showcase” version** with badges, features checklist, and quick links that looks very professional for hackathons.  
+### 🌐 Live Demo
+[![View on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?logo=vercel)](https://mangai-problemstatement-2-and-final-n66v6qvzz-mangai.vercel.app)
 
-Do you want me to make that version too?
-```
+### 💻 Local Development
+To run locally:
+```bash
+npm install
+npm run dev
